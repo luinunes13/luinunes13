@@ -38,16 +38,7 @@ Let's connect!
     <a href="https://discordapp.com/users/2318" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
 <div> 
 
- ##
- 
- **I am currently working with ...**
-<br><br>
-<img height="75em" width= "120em" src="https://aleen42.github.io/badges/src/photoshop.svg" />&nbsp;&nbsp; 
-<img height="75em" width= "120em" src="https://aleen42.github.io/badges/src/illustrator.svg" />&nbsp;&nbsp;
-<br>
-<img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white" />&nbsp;&nbsp;<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />&nbsp;&nbsp; <img src="https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white" />&nbsp;&nbsp; 
-
-
+ #
  
   ##
  
