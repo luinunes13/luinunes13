@@ -1,39 +1,58 @@
 ### Heey 👋
 
 I am **Luisa Nunes**,
+UX Designer | UX Researcher
 <br><br>
-I am a highly analytical professional currently pursuing a Higher Diploma in Science in Computing, eager to transition my career into the tech industry. I have a passion for exploring and studying new technologies and programming innovations.
+I create human-centred digital experiences through research, usability, and thoughtful design.
 
-During my career as a Fashion Product Designer, I developed advanced attention to detail and visual design skills. I also acquired a wide range of transferable skills directly applicable to the IT sector, including a strong focus on putting users first. I am adept at analyzing consumer data and behavioral insights to inform design decisions.
+Based in Dublin, Ireland 🇮🇪 | Open to UX Design opportunities.
 
-To enhance my professional skills and satisfy my quest for continuous learning, I have pursued a Diploma in UX Design and a Higher Diploma in Science in Computing. Through these programs, I have gained hands-on experience across various technology domains in demanding projects. These experiences have expanded my knowledge in areas such as Object-Oriented Software Engineering, Software Development, Computer Architecture, Operating Systems and Networks, Data Structures, Algorithms, Advanced Programming, User Research, and User Experience.
+🎯 Core Skills
 
-Feel free to reach out to me, and I would be happy to connect!
+UX Research: User Interviews, Usability Testing, Surveys, Competitive Analysis.
+
+UX/UI Design: Wireframing, User Flows, Prototyping, Interaction Design.
+
+Tools: Figma, Miro, Notion, Jira, Adobe Creative Suite.
+
+🚀 Featured Projects
+
+Explore selected UX case studies:
+
+Purple Turtle: Mortgage Overpayment Experience.
+
+Airline Booking: Booking Journey & Usability.
+
+TU Dublin App: Student Experience Research.
+
+👉 View all projects on my Portfolio
+
+🎓 Education
+
+Postgraduate in Digital Design — TU Dublin (2026)
+
+Professional Diploma in UX Design — UX Design Institute (2025)
+
+Higher Diploma in Computer Science — National College of Ireland (2022)
+
+💡 My Approach
+
+Combining UX research, analytical thinking, and visual design to transform user needs into intuitive digital experiences.
+
+Let's connect!
+
 ##
 
-**Currently,**
 <br><br>
 
-👩🏽‍💻 Transition into the tech industry.
+
 <br>
-📚 
-<br>
-2022 | Diploma in UX Design |UX Design Institute
-<br>
-2022 | Higher Diploma in Science in Computing | NCI – National College of Ireland
-<br>
-2016 | Postgraduate in Retail Business Management | Senai College
-<br>
-2014 | Bachelor's degree in Fashion Design | UTFPR University
-<br>
- ##
  
  **To know more, track me on:**
 
 <div>
   <a href="https://www.linkedin.com/in/luinunes" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://twitter.com/luinunes13" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" target="_blank"></a> 
-    <a href = "mailto:dev.luisanunes@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+    <a href = "mailto:luinunes@yahoo.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
     <a href="https://discordapp.com/users/2318" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
 <div> 
 
