@@ -7,7 +7,7 @@ I create human-centred digital experiences through research, usability, and thou
 
 Based in Dublin, Ireland 🇮🇪 | Open to UX Design opportunities.
 
-🎯 Core Skills
+**Core Skills**
 
 UX Research: User Interviews, Usability Testing, Surveys, Competitive Analysis.
 
@@ -15,7 +15,7 @@ UX/UI Design: Wireframing, User Flows, Prototyping, Interaction Design.
 
 Tools: Figma, Miro, Notion, Jira, Adobe Creative Suite.
 
-🚀 Featured Projects
+**Featured Projects**
 
 Explore selected UX case studies:
 
@@ -25,9 +25,9 @@ Airline Booking: Booking Journey & Usability.
 
 TU Dublin App: Student Experience Research.
 
-👉 View all projects on my Portfolio
+**View all projects on my Portfolio**
 
-🎓 Education
+**Education**
 
 Postgraduate in Digital Design — TU Dublin (2026)
 
@@ -35,7 +35,7 @@ Professional Diploma in UX Design — UX Design Institute (2025)
 
 Higher Diploma in Computer Science — National College of Ireland (2022)
 
-💡 My Approach
+**My Approach**
 
 Combining UX research, analytical thinking, and visual design to transform user needs into intuitive digital experiences.
 
