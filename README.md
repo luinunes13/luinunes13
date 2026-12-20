@@ -1,6 +1,7 @@
 ### Heey 👋
 
 I am **Luisa Nunes**,
+<br><br>
 **UX Designer | UX Researcher**
 <br><br>
 I create human-centred digital experiences through research, usability, and thoughtful design.
@@ -15,25 +16,6 @@ UX/UI Design: Wireframing, User Flows, Prototyping, Interaction Design.
 
 Tools: Figma, Miro, Notion, Jira, Adobe Creative Suite.
 
-**Featured Projects**
-
-Explore selected UX case studies:
-
-Purple Turtle: Mortgage Overpayment Experience.
-
-Airline Booking: Booking Journey & Usability.
-
-TU Dublin App: Student Experience Research.
-
-**View all projects on my Portfolio**
-
-**Education**
-
-Postgraduate in Digital Design — TU Dublin (2026)
-
-Professional Diploma in UX Design — UX Design Institute (2025)
-
-Higher Diploma in Computer Science — National College of Ireland (2022)
 
 **My Approach**
 
