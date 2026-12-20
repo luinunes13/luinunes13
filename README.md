@@ -1,10 +1,7 @@
 ### Heey 👋
 
 I am **Luisa Nunes**,
-<br><br>
 **UX Designer | UX Researcher**
-<br><br>
-
 <br><br>
 I create human-centred digital experiences through research, usability, and thoughtful design.
 
