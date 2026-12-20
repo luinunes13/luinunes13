@@ -26,9 +26,6 @@ Let's connect!
 ##
 
 <br><br>
-
-
-<br>
  
  **To know more, track me on:**
 
